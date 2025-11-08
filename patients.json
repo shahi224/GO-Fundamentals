@@ -1,0 +1,12 @@
+[
+  {
+    "name": "shahid",
+    "age": 24,
+    "cond": "bad"
+  },
+  {
+    "name": "Amal",
+    "age": 25,
+    "cond": "good"
+  }
+]
